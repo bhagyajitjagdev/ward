@@ -21,8 +21,8 @@ RUN xcaddy build \
     --with github.com/corazawaf/coraza-coreruleset/v4@v4.25.0 \
     --with github.com/mholt/caddy-ratelimit@v0.1.0 \
     --with github.com/porech/caddy-maxmind-geolocation@v1.0.3 \
-    --with github.com/hslatman/caddy-crowdsec-bouncer/http@v0.15.0 \
-    --with github.com/hslatman/caddy-crowdsec-bouncer/crowdsec@v0.15.0 \
+    --with github.com/hslatman/caddy-crowdsec-bouncer/http@v0.15.1 \
+    --with github.com/hslatman/caddy-crowdsec-bouncer/crowdsec@v0.15.1 \
     && rm -rf /go/pkg/mod /root/.cache/go-build
 
 FROM caddy:2.11.9
